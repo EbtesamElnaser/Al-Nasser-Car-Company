@@ -45,6 +45,7 @@ export const contacts = pgTable("contacts", {
 export const insertUserSchema = createInsertSchema(users).omit({
   id: true,
   createdAt: true,
+  role: true, // Role is set server-side, not by client
 }).extend({
   email: z.string().email("Invalid email address"),
   password: z.string().min(6, "Password must be at least 6 characters"),

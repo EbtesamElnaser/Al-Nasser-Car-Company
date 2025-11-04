@@ -1,10 +1,12 @@
 import { type User, type InsertUser, type Car, type InsertCar, type Contact, type InsertContact } from "@shared/schema";
 import { randomUUID } from "crypto";
-import bmwImage from "../attached_assets/generated_images/BMW_sedan_professional_photo_f94d5610.png";
-import mercedesImage from "../attached_assets/generated_images/Mercedes_luxury_car_photo_2ac03973.png";
-import toyotaImage from "../attached_assets/generated_images/Toyota_SUV_professional_shot_0c266f1b.png";
-import nissanImage from "../attached_assets/generated_images/Nissan_sports_car_photo_6c4a9a0b.png";
-import hyundaiImage from "../attached_assets/generated_images/Hyundai_sedan_professional_image_b29cfcc2.png";
+
+// Image paths for seed data
+const bmwImage = "/attached_assets/generated_images/BMW_sedan_professional_photo_f94d5610.png";
+const mercedesImage = "/attached_assets/generated_images/Mercedes_luxury_car_photo_2ac03973.png";
+const toyotaImage = "/attached_assets/generated_images/Toyota_SUV_professional_shot_0c266f1b.png";
+const nissanImage = "/attached_assets/generated_images/Nissan_sports_car_photo_6c4a9a0b.png";
+const hyundaiImage = "/attached_assets/generated_images/Hyundai_sedan_professional_image_b29cfcc2.png";
 
 export interface IStorage {
   // User operations

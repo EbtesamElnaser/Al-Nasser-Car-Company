@@ -53,10 +53,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
       // Hash password
       const hashedPassword = await bcrypt.hash(validatedData.password, 10);
       
-      // Create user
+      // Create user with default "user" role (never trust client-provided role)
       const user = await storage.createUser({
         ...validatedData,
         password: hashedPassword,
+        role: "user", // Always set role to "user" for signups
       });
 
       // Generate JWT token
